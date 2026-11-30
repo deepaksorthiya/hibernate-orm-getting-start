@@ -72,6 +72,7 @@ public class HibernateUtil {
             Map<String, Object> settings = new HashMap<>();
             settings.put(JdbcSettings.JAKARTA_JTA_DATASOURCE, getDataSource(database));
             settings.put(JdbcSettings.CONNECTION_PROVIDER_DISABLES_AUTOCOMMIT, true);
+            settings.put(JdbcSettings.JDBC_TIME_ZONE, "UTC");
 //            settings.put(JdbcSettings.SHOW_SQL, "true");
 //            settings.put(JdbcSettings.FORMAT_SQL, "true");
 //            settings.put(JdbcSettings.HIGHLIGHT_SQL, "true");
